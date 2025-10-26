@@ -1,4 +1,4 @@
-# 📝 Google Docs Clone (MERN Stack + Quill + ShareDB)
+# 📝 Docify (MERN Stack + Quill + ShareDB)
 
 A real-time collaborative document editor inspired by Google Docs, built using the **MERN stack**, **Quill.js**, **ShareDB**, and **WebSockets**.  
 Multiple users can edit the same document simultaneously with real-time synchronization.
