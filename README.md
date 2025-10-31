@@ -98,8 +98,6 @@ google-docs-clone/
 **Ayush Kamble**  
 💼 Diploma in Computer Engineering  
 💻 Aspiring Full Stack Developer | MERN | Java Full Stack | Cloud & DevOps  
-📧 [Your Email Here]  
-🌐 [Your Portfolio or LinkedIn Here]
 
 ## 📄 License
 
