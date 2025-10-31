@@ -50,7 +50,7 @@ Server runs on 👉 **http://localhost:4000**
 ### 3️⃣ Frontend Setup
 
 ```bash
-cd ../client
+cd frontend
 npm install
 npm run dev
 ```
